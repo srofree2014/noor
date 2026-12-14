@@ -6,12 +6,12 @@
 
 ملف APK من صفحة الإصدارات: <https://github.com/srofree2014/noor/releases/latest>
 
-النسخة الحالية: ٢٫٠٫٠ — الحجم ٥٥ ميجا.
+النسخة الحالية: ٢٫٠٫١ — الحجم ٥٥ ميجا (٥٧٬٦٢٨٬٩٨٠ بايت)، واسم الملف `noor-2.0.0.apk`.
 
-SHA-256 لملف `noor-2.0.0.apk`:
+SHA-256 للملف:
 
 ```
-cfd56ba44c4e9882f3855a3d22080ad72abad10224b91efd74e9838ec10783cf
+ca73b9753ed2e45fe5ebc06a5603bcefa96061d9a17c92eaa37bd84ebcdabf59
 ```
 
 ## ملاحظات
